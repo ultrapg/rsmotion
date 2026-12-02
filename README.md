@@ -10,8 +10,6 @@
 
 [![rsmotion launch demo — click to play the 40s video](assets/rsmotion-demo.webp)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.mp4)
 
-<sub>▶ Click the preview to play the 40s launch video (1080p).</sub>
-
 ---
 
 ## What's New in v0.1.0
