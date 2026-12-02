@@ -8,7 +8,7 @@
 [![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20V8%20%2B%20Skia%20GPU-green.svg)](#architecture-overview)
 [![Release](https://img.shields.io/badge/Release-v0.1.0-purple.svg)](https://github.com/ultrapg/rsmotion/releases/tag/v0.1.0)
 
-https://github.com/ultrapg/rsmotion/releases/download/v0.1.0/rsmotion-readme.mp4
+[![rsmotion launch demo](assets/rsmotion-demo.webp)](https://github.com/ultrapg/rsmotion/releases/download/v0.1.0/rsmotion-readme.mp4)
 
 ---
 
