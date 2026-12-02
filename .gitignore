@@ -7,3 +7,5 @@
 *.mp4
 !tests/fixtures/public/sample-video.mp4
 .DS_Store
+
+!assets/rsmotion-demo.mp4
