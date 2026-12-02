@@ -8,9 +8,9 @@
 [![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20V8%20%2B%20Skia%20GPU-green.svg)](#architecture-overview)
 [![Release](https://img.shields.io/badge/Release-v0.1.0-purple.svg)](https://github.com/ultrapg/rsmotion/releases/tag/v0.1.0)
 
-<video src="https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.mp4" poster="https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.webp" controls muted loop playsinline width="100%"></video>
+[![rsmotion launch demo — click to play the 40s video](assets/rsmotion-demo.webp)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.mp4)
 
-<sub>Video not loading? [Watch the 40s launch video](https://github.com/ultrapg/rsmotion/releases/download/v0.1.0/rsmotion-readme.mp4).</sub>
+<sub>▶ Click the preview to play the 40s launch video (1080p).</sub>
 
 ---
 
