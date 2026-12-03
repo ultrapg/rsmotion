@@ -10,7 +10,7 @@
 
 [![rsmotion launch demo — click to play the 40s video](assets/rsmotion-demo.webp)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.mp4)
 
-[▶ rsmotion showcase — 2:00 kinetic demo, rendered with rsmotion (720p30)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-showcase.mp4)
+https://github.com/user-attachments/assets/eaa04cb9-4a6d-4e32-bd80-a1e4cbbf31d8
 
 ---
 
