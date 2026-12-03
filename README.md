@@ -10,6 +10,10 @@
 
 [![rsmotion launch demo — click to play the 40s video](assets/rsmotion-demo.webp)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.mp4)
 
+---
+
+What  <img src="https://upload.wikimedia.org/wikipedia/commons/b/b0/Claude_AI_symbol.svg" width="15" height="15" alt="Claude" align="absmiddle" /> **Claude Fable 5.2**  did with it:
+
 https://github.com/user-attachments/assets/eaa04cb9-4a6d-4e32-bd80-a1e4cbbf31d8
 
 ---
