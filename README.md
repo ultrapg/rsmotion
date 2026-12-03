@@ -10,6 +10,8 @@
 
 [![rsmotion launch demo — click to play the 40s video](assets/rsmotion-demo.webp)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.mp4)
 
+[▶ rsmotion showcase — 2:00 kinetic demo, rendered with rsmotion (720p30)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-showcase.mp4)
+
 ---
 
 ## What's New in v0.1.0
