@@ -4,9 +4,9 @@
 > High-performance video (`render`), still (`still`), frame-sequence (`frames`), and bundle (`bundle`) CLI for Remotion `v4.0.545` projects with **zero Chromium overhead on Tier 1**, pure-Rust Rolldown bundling (`97.1x` faster than Webpack), embedded V8, `taffy` Flexbox/Grid, headless Skia EGL GPU rasterization, native Skottie Lottie, HTML5 `<canvas>` 2D, and automatic Chrome CDP fallback for WebGL.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20x86__64-orange.svg)](#building-from-source)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20x86__64%20%7C%20ARM64-orange.svg)](#building-from-source)
 [![Engine](https://img.shields.io/badge/Engine-Rust%20%2B%20V8%20%2B%20Skia%20GPU-green.svg)](#architecture-overview)
-[![Release](https://img.shields.io/badge/Release-v0.1.0-purple.svg)](https://github.com/ultrapg/rsmotion/releases/tag/v0.1.0)
+[![Release](https://img.shields.io/badge/Release-v0.1.1-purple.svg)](https://github.com/ultrapg/rsmotion/releases/tag/v0.1.1)
 
 [![rsmotion launch demo — click to play the 40s video](assets/rsmotion-demo.webp)](https://github.com/ultrapg/rsmotion/raw/main/assets/rsmotion-demo.mp4)
 
@@ -160,22 +160,25 @@ Instead of spinning up Chromium processes, serializing compositor screenshots ov
 
 ---
 
-## Quick Start: Prebuilt Linux Binary (v0.1.0)
+## Quick Start: Prebuilt Linux Binary (v0.1.1)
 
 ```bash
-curl -LO https://github.com/ultrapg/rsmotion/releases/download/v0.1.0/rsmotion-linux-x86_64.tar.gz
-curl -LO https://github.com/ultrapg/rsmotion/releases/download/v0.1.0/SHA256SUMS.txt
-sha256sum -c SHA256SUMS.txt
-tar -xzf rsmotion-linux-x86_64.tar.gz
+# x86_64 (amd64)
+curl -LO https://github.com/ultrapg/rsmotion/releases/download/v0.1.1/rsmotion-linux-x86_64.tar.gz
+
+# ARM64 (aarch64)
+curl -LO https://github.com/ultrapg/rsmotion/releases/download/v0.1.1/rsmotion-linux-aarch64.tar.gz
+
+curl -LO https://github.com/ultrapg/rsmotion/releases/download/v0.1.1/SHA256SUMS.txt
+sha256sum --ignore-missing -c SHA256SUMS.txt
+tar -xzf rsmotion-linux-$(uname -m).tar.gz
 cd rsmotion
 ./rsmotion --version
 ```
 
-- **Release:** [`v0.1.0`](https://github.com/ultrapg/rsmotion/releases/tag/v0.1.0)
-- **Archive:** `rsmotion-linux-x86_64.tar.gz` (`37,788,262` bytes / `36.04 MiB`)
-- **Stripped Binary:** `rsmotion/rsmotion` (`97,646,520` bytes / `93.12 MiB`, `strip --strip-all`)
-- **Archive SHA-256:** `010310cab91bfcbe07d743c9610a1ca6e7cb5b8e9daa6dcf4857e976f62967fc`
-- **Binary SHA-256:** `fed40f527b027a5af6b8436e1dc40740417976ce8fea230b76088eecea629b6c`
+- **Release:** [`v0.1.1`](https://github.com/ultrapg/rsmotion/releases/tag/v0.1.1)
+- **Archives:** `rsmotion-linux-x86_64.tar.gz`, `rsmotion-linux-aarch64.tar.gz`
+- **Checksums:** [`SHA256SUMS.txt`](https://github.com/ultrapg/rsmotion/releases/download/v0.1.1/SHA256SUMS.txt)
 
 ### 1. Render Directly from a TypeScript Entrypoint
 ```bash

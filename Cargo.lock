@@ -3216,7 +3216,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-analyze"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rsmotion-core",
  "rsmotion-js",
@@ -3230,7 +3230,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-bundler"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "rolldown",
@@ -3245,7 +3245,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-cdp"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "base64 0.22.1",
  "clap",
@@ -3266,7 +3266,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-cli"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "clap",
@@ -3289,7 +3289,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "clap",
  "serde",
@@ -3299,7 +3299,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-css"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "cssparser",
  "rsmotion-scene",
@@ -3308,7 +3308,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-encode"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "image",
  "png 0.17.16",
@@ -3320,7 +3320,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-js"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "deno_core",
  "image",
@@ -3341,7 +3341,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-layout"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rsmotion-css",
  "rsmotion-media",
@@ -3353,7 +3353,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-media"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "serde",
  "serde_json",
@@ -3368,7 +3368,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-raster"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "image",
  "khronos-egl",
@@ -3387,7 +3387,7 @@ dependencies = [
 
 [[package]]
 name = "rsmotion-scene"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "rsmotion-core",
  "rsmotion-encode",
